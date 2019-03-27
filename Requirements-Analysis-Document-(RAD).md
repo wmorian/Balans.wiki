@@ -15,6 +15,9 @@
 ## Intro <a name="intro"></a>
 ### Purpose <a name="purpose"></a>
 This document completely describes the system in terms of functional and nonfunctional requirements and serves as a contractual basis between the client and the developers.
+### Purpose of the System<a name="defacroab"></a>
+### Definitions, acronyms, and abbreviations <a name="defacroab"></a>
+### References <a name="refrences"></a>
 
 ## Proposed system <a name="paragraph2"></a>
 ### Overview<a name="para21"></a>
